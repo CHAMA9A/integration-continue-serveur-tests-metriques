@@ -290,3 +290,5 @@ curl -X DELETE http://localhost:8000/products/1
 ## 👥 Auteurs
 
 Projet réalisé dans le cadre du TP DevOps — Intégration Continue.
+
+Mohamed Ali JAMMAA
