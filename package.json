@@ -1,0 +1,10 @@
+{
+  "name": "boutique-produits",
+  "version": "1.0.0",
+  "description": "Boutique en ligne — API Produits (FastAPI + Streamlit)",
+  "private": true,
+  "scripts": {
+    "start": "echo 'Python project — use uvicorn or streamlit to run'",
+    "vercel-build": "echo 'Python build — nothing to do'"
+  }
+}
